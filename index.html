@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Generator Pro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 class="title">Password Generator  </h1>
+
+  <div class="main-container">
+    <!-- Left: Options -->
+    <div class="settings">
+      <h3>Settings</h3>
+      <label>Password Length:</label>
+      <input type="number" id="length" min="4" max="50" value="12">
+
+      <div class="checkboxes">
+        <label><input type="checkbox" id="upper" checked> Uppercase</label>
+        <label><input type="checkbox" id="lower" checked> Lowercase</label>
+        <label><input type="checkbox" id="number" checked> Numbers</label>
+        <label><input type="checkbox" id="symbol" checked> Symbols</label>
+        <label><input type="checkbox" id="exclude"> Exclude Similar (l,1,I,O,0)</label>
+      </div>
+
+      <label>Custom Characters:</label>
+      <input type="text" id="custom" placeholder="Optional: custom charset">
+
+      <h4>Presets:</h4>
+      <div class="presets">
+        <button onclick="applyPreset('strong')">Strong (16, all)</button>
+        <button onclick="applyPreset('medium')">Medium (12, no symbols)</button>
+        <button onclick="applyPreset('pin')">PIN (4 digits)</button>
+      </div>
+
+      <button class="generate-btn" onclick="generatePassword()">Generate</button>
+    </div>
+
+    <!-- Right: Output -->
+    <div class="output">
+      <h3>Result</h3>
+      <p id="password">Your password will appear here</p>
+      <p id="strength">Strength: N/A</p>
+      <p id="crackTime">Estimated Crack Time: --</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top, #0d0d10, #000);
+  color: #e0e0e0;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+.title {
+  color: #00ffe0;
+  text-shadow: 0 0 10px #00ffe0;
+  margin-bottom: 20px;
+}
+
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  background: rgba(30, 30, 35, 0.9);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 255, 180, 0.2);
+  width: 900px;
+  margin: auto;
+}
+
+.settings, .output {
+  background: #111;
+  padding: 20px;
+  border-radius: 12px;
+  flex: 1;
+  box-shadow: 0 0 15px rgba(0, 255, 180, 0.1);
+}
+
+h3 {
+  color: #00ffb3;
+  margin-bottom: 10px;
+}
+
+input[type="number"], input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  background: #1e1e25;
+  color: #00ffd0;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+input[type="checkbox"] {
+  accent-color: #00ffd0;
+}
+
+.checkboxes label {
+  display: block;
+  margin: 5px 0;
+  text-align: left;
+}
+
+.presets {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.presets button {
+  flex: 1;
+  background: linear-gradient(90deg, #00ffb3, #007bff);
+  border: none;
+  color: #000;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 8px;
+  margin: 3px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.presets button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #00ffd0;
+}
+
+.generate-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(90deg, #00ffd0, #00b4ff);
+  border: none;
+  border-radius: 8px;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.generate-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00ffd0;
+}
+
+.output p {
+  margin: 10px 0;
+}
+
+#password {
+  background: #1e1e25;
+  border-radius: 6px;
+  padding: 10px;
+  color: #00ffd0;
+  font-weight: bold;
+  word-break: break-all;
+  text-shadow: 0 0 6px #00ffd0;
+}
